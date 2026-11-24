@@ -1,0 +1,3364 @@
+[
+  {
+    "operationId": "company-fiscal-years",
+    "file": "company-fiscal-years.md",
+    "method": "get",
+    "path": "/api/external/v2/fiscal_years",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "createCustomerInvoiceEInvoiceImport",
+    "file": "createcustomerinvoiceeinvoiceimport.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/e_invoices/imports",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "createCustomerInvoiceFromQuote",
+    "file": "createcustomerinvoicefromquote.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/create_from_quote",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "createPurchaseRequestImport",
+    "file": "createpurchaserequestimport.md",
+    "method": "post",
+    "path": "/api/external/v2/purchase_requests/imports",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "createSupplierInvoiceEInvoiceImport",
+    "file": "createsupplierinvoiceeinvoiceimport.md",
+    "method": "post",
+    "path": "/api/external/v2/supplier_invoices/e_invoices/imports",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "createTransaction",
+    "file": "createtransaction.md",
+    "method": "post",
+    "path": "/api/external/v2/transactions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "deleteCustomerContact",
+    "file": "deletecustomercontact.md",
+    "method": "delete",
+    "path": "/api/external/v2/customers/{customer_id}/contacts/{id}",
+    "official_updated_at": "2026-09-25T13:17:59.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "deleteCustomerInvoiceMatchedTransactions",
+    "file": "deletecustomerinvoicematchedtransactions.md",
+    "method": "delete",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/matched_transactions/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "deleteCustomerInvoices",
+    "file": "deletecustomerinvoices.md",
+    "method": "delete",
+    "path": "/api/external/v2/customer_invoices/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "deleteLedgerEntryLinesUnletter",
+    "file": "deleteledgerentrylinesunletter.md",
+    "method": "delete",
+    "path": "/api/external/v2/ledger_entry_lines/lettering",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "deleteSepaMandate",
+    "file": "deletesepamandate.md",
+    "method": "delete",
+    "path": "/api/external/v2/sepa_mandates/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "deleteSupplierInvoiceMatchedTransactions",
+    "file": "deletesupplierinvoicematchedtransactions.md",
+    "method": "delete",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/matched_transactions/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "deleteWebhookSubscription",
+    "file": "deletewebhooksubscription.md",
+    "method": "delete",
+    "path": "/api/external/v2/webhook_subscriptions/{id}",
+    "official_updated_at": "2026-09-07T13:57:25.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "exportAnalyticalGeneralLedger",
+    "file": "exportanalyticalgeneralledger.md",
+    "method": "post",
+    "path": "/api/external/v2/exports/analytical_general_ledgers",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "exportFec",
+    "file": "exportfec.md",
+    "method": "post",
+    "path": "/api/external/v2/exports/fecs",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "exportGeneralLedger",
+    "file": "exportgeneralledger.md",
+    "method": "post",
+    "path": "/api/external/v2/exports/general_ledgers",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "finalizeCustomerInvoice",
+    "file": "finalizecustomerinvoice.md",
+    "method": "put",
+    "path": "/api/external/v2/customer_invoices/{id}/finalize",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getAnalyticalGeneralLedgerExport",
+    "file": "getanalyticalgeneralledgerexport.md",
+    "method": "get",
+    "path": "/api/external/v2/exports/analytical_general_ledgers/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getBankAccount",
+    "file": "getbankaccount.md",
+    "method": "get",
+    "path": "/api/external/v2/bank_accounts/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getBankAccounts",
+    "file": "getbankaccounts.md",
+    "method": "get",
+    "path": "/api/external/v2/bank_accounts",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getBankEstablishments",
+    "file": "getbankestablishments.md",
+    "method": "get",
+    "path": "/api/external/v2/bank_establishments",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getBillingEmailTemplates",
+    "file": "getbillingemailtemplates.md",
+    "method": "get",
+    "path": "/api/external/v2/billing_email_templates",
+    "official_updated_at": "2026-10-21T10:49:25.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getBillingSubscription",
+    "file": "getbillingsubscription.md",
+    "method": "get",
+    "path": "/api/external/v2/billing_subscriptions/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/customer_invoice_data/properties/exchange_rate/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^-?\\d+(\\.\\d+)?$"
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/customer_invoice_data/properties/exchange_rate/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^-?\\d+(\\.\\d+)?$"
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getBillingSubscriptionInvoiceLines",
+    "file": "getbillingsubscriptioninvoicelines.md",
+    "method": "get",
+    "path": "/api/external/v2/billing_subscriptions/{billing_subscription_id}/invoice_lines",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getBillingSubscriptionInvoiceLineSections",
+    "file": "getbillingsubscriptioninvoicelinesections.md",
+    "method": "get",
+    "path": "/api/external/v2/billing_subscriptions/{billing_subscription_id}/invoice_line_sections",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getBillingSubscriptions",
+    "file": "getbillingsubscriptions.md",
+    "method": "get",
+    "path": "/api/external/v2/billing_subscriptions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/customer_invoice_data/properties/exchange_rate/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^-?\\d+(\\.\\d+)?$"
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/customer_invoice_data/properties/exchange_rate/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^-?\\d+(\\.\\d+)?$"
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCategories",
+    "file": "getcategories.md",
+    "method": "get",
+    "path": "/api/external/v2/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCategory",
+    "file": "getcategory.md",
+    "method": "get",
+    "path": "/api/external/v2/categories/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCategoryGroup",
+    "file": "getcategorygroup.md",
+    "method": "get",
+    "path": "/api/external/v2/category_groups/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCategoryGroupCategories",
+    "file": "getcategorygroupcategories.md",
+    "method": "get",
+    "path": "/api/external/v2/category_groups/{category_group_id}/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCategoryGroups",
+    "file": "getcategorygroups.md",
+    "method": "get",
+    "path": "/api/external/v2/category_groups",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCommercialDocument",
+    "file": "getcommercialdocument.md",
+    "method": "get",
+    "path": "/api/external/v2/commercial_documents/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCommercialDocumentAppendices",
+    "file": "getcommercialdocumentappendices.md",
+    "method": "get",
+    "path": "/api/external/v2/commercial_documents/{commercial_document_id}/appendices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCommercialDocumentInvoiceLines",
+    "file": "getcommercialdocumentinvoicelines.md",
+    "method": "get",
+    "path": "/api/external/v2/commercial_documents/{commercial_document_id}/invoice_lines",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/required",
+        "sdk": [
+          "amount",
+          "created_at",
+          "currency_amount",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "description",
+          "discount",
+          "id",
+          "label",
+          "product",
+          "quantity",
+          "raw_currency_unit_price",
+          "section_rank",
+          "tax",
+          "unit",
+          "updated_at",
+          "vat_rate"
+        ],
+        "official": [
+          "amount",
+          "created_at",
+          "currency_amount",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "custom_fields",
+          "description",
+          "discount",
+          "id",
+          "label",
+          "product",
+          "quantity",
+          "raw_currency_unit_price",
+          "section_rank",
+          "tax",
+          "unit",
+          "updated_at",
+          "vat_rate"
+        ]
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "**Experimental** — under active development, may change without notice. Do not rely on this field in production integrations.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "description": "The `api_name` of the custom field",
+                "type": "string",
+                "example": "delivery_terms"
+              },
+              "value": {
+                "description": "Format depends on the field type: plain string for `text`; numeric string for `number` (e.g. `\"42.5\"`); ISO 8601 date for `date` (e.g. `\"2025-01-15\"`); option label for `single_select`; array of option labels for `multi_select`.",
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ],
+                "example": "Delivered at place"
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/required",
+        "sdk": [
+          "id",
+          "label",
+          "unit",
+          "quantity",
+          "amount",
+          "currency_amount",
+          "description",
+          "product",
+          "vat_rate",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "tax",
+          "raw_currency_unit_price",
+          "discount",
+          "section_rank",
+          "created_at",
+          "updated_at"
+        ],
+        "official": [
+          "id",
+          "label",
+          "unit",
+          "quantity",
+          "amount",
+          "currency_amount",
+          "description",
+          "product",
+          "vat_rate",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "tax",
+          "raw_currency_unit_price",
+          "discount",
+          "section_rank",
+          "created_at",
+          "updated_at",
+          "custom_fields"
+        ]
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCommercialDocumentInvoiceLineSections",
+    "file": "getcommercialdocumentinvoicelinesections.md",
+    "method": "get",
+    "path": "/api/external/v2/commercial_documents/{commercial_document_id}/invoice_line_sections",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCompanyCustomer",
+    "file": "getcompanycustomer.md",
+    "method": "get",
+    "path": "/api/external/v2/company_customers/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCompanyFeatures",
+    "file": "getcompanyfeatures.md",
+    "method": "get",
+    "path": "/api/external/v2/company/features",
+    "official_updated_at": "2026-10-01T08:59:06.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomer",
+    "file": "getcustomer.md",
+    "method": "get",
+    "path": "/api/external/v2/customers/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerCategories",
+    "file": "getcustomercategories.md",
+    "method": "get",
+    "path": "/api/external/v2/customers/{customer_id}/categories",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerChanges",
+    "file": "getcustomerchanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/customers",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerContact",
+    "file": "getcustomercontact.md",
+    "method": "get",
+    "path": "/api/external/v2/customers/{customer_id}/contacts/{id}",
+    "official_updated_at": "2026-09-25T13:17:42.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerContacts",
+    "file": "getcustomercontacts.md",
+    "method": "get",
+    "path": "/api/external/v2/customers/{customer_id}/contacts",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerElectronicBillingAddresses",
+    "file": "getcustomerelectronicbillingaddresses.md",
+    "method": "get",
+    "path": "/api/external/v2/customers/{customer_id}/electronic_billing_addresses",
+    "official_updated_at": "2026-10-14T07:37:59.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoice",
+    "file": "getcustomerinvoice.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceAppendices",
+    "file": "getcustomerinvoiceappendices.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/appendices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceCategories",
+    "file": "getcustomerinvoicecategories.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceComments",
+    "file": "getcustomerinvoicecomments.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/comments",
+    "official_updated_at": "2026-11-13T13:22:11.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceCustomHeaderFields",
+    "file": "getcustomerinvoicecustomheaderfields.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/custom_header_fields",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceInstallments",
+    "file": "getcustomerinvoiceinstallments.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/installments",
+    "official_updated_at": "2026-09-01T15:43:42.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceInvoiceLines",
+    "file": "getcustomerinvoiceinvoicelines.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/invoice_lines",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/ean_code",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "string",
+          "nullable": true
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/ledger_account",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "number": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "number",
+            "url"
+          ]
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/required",
+        "sdk": [
+          "amount",
+          "created_at",
+          "currency_amount",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "custom_fields",
+          "description",
+          "discount",
+          "id",
+          "imputation_dates",
+          "label",
+          "performance_period",
+          "product",
+          "quantity",
+          "raw_currency_unit_price",
+          "section_rank",
+          "substance",
+          "tax",
+          "unit",
+          "updated_at",
+          "vat_rate"
+        ],
+        "official": [
+          "amount",
+          "created_at",
+          "currency_amount",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "custom_fields",
+          "description",
+          "discount",
+          "ean_code",
+          "id",
+          "imputation_dates",
+          "label",
+          "ledger_account",
+          "performance_period",
+          "product",
+          "quantity",
+          "raw_currency_unit_price",
+          "section_rank",
+          "substance",
+          "tax",
+          "unit",
+          "updated_at",
+          "vat_rate"
+        ]
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/ean_code",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "EAN code (8 or 13 digits) set on the line itself. `null` when the line has none; a product's EAN code is on the product.",
+          "type": "string",
+          "nullable": true,
+          "example": "4006381333931"
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/ledger_account",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "Ledger account of the invoice line.",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "integer",
+              "format": "int64",
+              "example": 1255
+            },
+            "number": {
+              "description": "Ledger account number",
+              "type": "string",
+              "example": "706000"
+            },
+            "url": {
+              "description": "URL to get the ledger account.",
+              "type": "string",
+              "example": "https://app.pennylane.com/api/external/v2/ledger_accounts/1255"
+            }
+          },
+          "required": [
+            "id",
+            "number",
+            "url"
+          ]
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/required",
+        "sdk": [
+          "id",
+          "label",
+          "unit",
+          "quantity",
+          "amount",
+          "currency_amount",
+          "description",
+          "product",
+          "vat_rate",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "tax",
+          "raw_currency_unit_price",
+          "discount",
+          "section_rank",
+          "imputation_dates",
+          "performance_period",
+          "created_at",
+          "updated_at",
+          "substance",
+          "custom_fields"
+        ],
+        "official": [
+          "id",
+          "label",
+          "unit",
+          "quantity",
+          "amount",
+          "currency_amount",
+          "description",
+          "product",
+          "ean_code",
+          "ledger_account",
+          "vat_rate",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "tax",
+          "raw_currency_unit_price",
+          "discount",
+          "section_rank",
+          "imputation_dates",
+          "performance_period",
+          "created_at",
+          "updated_at",
+          "substance",
+          "custom_fields"
+        ]
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceInvoiceLineSections",
+    "file": "getcustomerinvoiceinvoicelinesections.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/invoice_line_sections",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceMatchedTransactions",
+    "file": "getcustomerinvoicematchedtransactions.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/matched_transactions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoicePayments",
+    "file": "getcustomerinvoicepayments.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/payments",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoices",
+    "file": "getcustomerinvoices.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/allOf/1/properties/included/properties/invoice_lines/additionalProperties/properties/items/items/properties/ean_code",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "string",
+          "nullable": true
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/allOf/1/properties/included/properties/invoice_lines/additionalProperties/properties/items/items/properties/ledger_account",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "number": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "number",
+            "url"
+          ]
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/allOf/1/properties/included/properties/invoice_lines/additionalProperties/properties/items/items/required",
+        "sdk": [
+          "amount",
+          "created_at",
+          "currency_amount",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "custom_fields",
+          "description",
+          "discount",
+          "id",
+          "imputation_dates",
+          "label",
+          "performance_period",
+          "product",
+          "quantity",
+          "raw_currency_unit_price",
+          "section_rank",
+          "substance",
+          "tax",
+          "unit",
+          "updated_at",
+          "vat_rate"
+        ],
+        "official": [
+          "amount",
+          "created_at",
+          "currency_amount",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "custom_fields",
+          "description",
+          "discount",
+          "ean_code",
+          "id",
+          "imputation_dates",
+          "label",
+          "ledger_account",
+          "performance_period",
+          "product",
+          "quantity",
+          "raw_currency_unit_price",
+          "section_rank",
+          "substance",
+          "tax",
+          "unit",
+          "updated_at",
+          "vat_rate"
+        ]
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/allOf/1/properties/included/properties/invoice_lines/additionalProperties/properties/items/items/properties/ean_code",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "EAN code (8 or 13 digits) set on the line itself. `null` when the line has none; a product's EAN code is on the product.",
+          "type": "string",
+          "nullable": true,
+          "example": "4006381333931"
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/allOf/1/properties/included/properties/invoice_lines/additionalProperties/properties/items/items/properties/ledger_account",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "Ledger account of the invoice line.",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "integer",
+              "format": "int64",
+              "example": 1255
+            },
+            "number": {
+              "description": "Ledger account number",
+              "type": "string",
+              "example": "706000"
+            },
+            "url": {
+              "description": "URL to get the ledger account.",
+              "type": "string",
+              "example": "https://app.pennylane.com/api/external/v2/ledger_accounts/1255"
+            }
+          },
+          "required": [
+            "id",
+            "number",
+            "url"
+          ]
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/allOf/1/properties/included/properties/invoice_lines/additionalProperties/properties/items/items/required",
+        "sdk": [
+          "id",
+          "label",
+          "unit",
+          "quantity",
+          "amount",
+          "currency_amount",
+          "description",
+          "product",
+          "vat_rate",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "tax",
+          "raw_currency_unit_price",
+          "discount",
+          "section_rank",
+          "imputation_dates",
+          "performance_period",
+          "created_at",
+          "updated_at",
+          "substance",
+          "custom_fields"
+        ],
+        "official": [
+          "id",
+          "label",
+          "unit",
+          "quantity",
+          "amount",
+          "currency_amount",
+          "description",
+          "product",
+          "ean_code",
+          "ledger_account",
+          "vat_rate",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "tax",
+          "raw_currency_unit_price",
+          "discount",
+          "section_rank",
+          "imputation_dates",
+          "performance_period",
+          "created_at",
+          "updated_at",
+          "substance",
+          "custom_fields"
+        ]
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoicesChanges",
+    "file": "getcustomerinvoiceschanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/customer_invoices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomerInvoiceTemplates",
+    "file": "getcustomerinvoicetemplates.md",
+    "method": "get",
+    "path": "/api/external/v2/customer_invoice_templates",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getCustomers",
+    "file": "getcustomers.md",
+    "method": "get",
+    "path": "/api/external/v2/customers",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getFecExport",
+    "file": "getfecexport.md",
+    "method": "get",
+    "path": "/api/external/v2/exports/fecs/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getGeneralLedgerExport",
+    "file": "getgeneralledgerexport.md",
+    "method": "get",
+    "path": "/api/external/v2/exports/general_ledgers/{id}",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getGocardlessMandate",
+    "file": "getgocardlessmandate.md",
+    "method": "get",
+    "path": "/api/external/v2/gocardless_mandates/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getGocardlessMandates",
+    "file": "getgocardlessmandates.md",
+    "method": "get",
+    "path": "/api/external/v2/gocardless_mandates",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getIndividualCustomer",
+    "file": "getindividualcustomer.md",
+    "method": "get",
+    "path": "/api/external/v2/individual_customers/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getJournal",
+    "file": "getjournal.md",
+    "method": "get",
+    "path": "/api/external/v2/journals/{id}",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getJournals",
+    "file": "getjournals.md",
+    "method": "get",
+    "path": "/api/external/v2/journals",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerAccount",
+    "file": "getledgeraccount.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_accounts/{id}",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerAccounts",
+    "file": "getledgeraccounts.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_accounts",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntries",
+    "file": "getledgerentries.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_entries",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntriesCategoryChanges",
+    "file": "getledgerentriescategorychanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/ledger_entries_categories",
+    "official_updated_at": "2026-07-28T16:26:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntriesChanges",
+    "file": "getledgerentrieschanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/ledger_entries",
+    "official_updated_at": "2026-10-08T12:50:58.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntriesDmsFiles",
+    "file": "getledgerentriesdmsfiles.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_entries/{ledger_entry_id}/dms_files",
+    "official_updated_at": "2026-10-07T13:26:48.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntriesLedgerEntryLines",
+    "file": "getledgerentriesledgerentrylines.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_entries/{ledger_entry_id}/ledger_entry_lines",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntry",
+    "file": "getledgerentry.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_entries/{id}",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntryLine",
+    "file": "getledgerentryline.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_entry_lines/{id}",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntryLineChanges",
+    "file": "getledgerentrylinechanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/ledger_entry_lines",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntryLines",
+    "file": "getledgerentrylines.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_entry_lines",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntryLinesCategories",
+    "file": "getledgerentrylinescategories.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_entry_lines/{ledger_entry_line_id}/categories",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntryLinesCategoryChanges",
+    "file": "getledgerentrylinescategorychanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/ledger_entry_lines_categories",
+    "official_updated_at": "2026-07-28T16:25:59.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getLedgerEntryLinesLetteredLedgerEntryLines",
+    "file": "getledgerentrylinesletteredledgerentrylines.md",
+    "method": "get",
+    "path": "/api/external/v2/ledger_entry_lines/{ledger_entry_line_id}/lettered_ledger_entry_lines",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getMe",
+    "file": "getme.md",
+    "method": "get",
+    "path": "/api/external/v2/me",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getPaRegistrations",
+    "file": "getparegistrations.md",
+    "method": "get",
+    "path": "/api/external/v2/pa_registrations",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getProAccountMandateMigrations",
+    "file": "getproaccountmandatemigrations.md",
+    "method": "get",
+    "path": "/api/external/v2/pro_account/mandate_migrations",
+    "official_updated_at": "2026-06-18T13:30:26.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getProAccountMandates",
+    "file": "getproaccountmandates.md",
+    "method": "get",
+    "path": "/api/external/v2/pro_account/mandates",
+    "official_updated_at": "2026-06-18T13:30:08.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getProduct",
+    "file": "getproduct.md",
+    "method": "get",
+    "path": "/api/external/v2/products/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getProductChanges",
+    "file": "getproductchanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/products",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getProducts",
+    "file": "getproducts.md",
+    "method": "get",
+    "path": "/api/external/v2/products",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getPurchaseRequest",
+    "file": "getpurchaserequest.md",
+    "method": "get",
+    "path": "/api/external/v2/purchase_requests/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getPurchaseRequests",
+    "file": "getpurchaserequests.md",
+    "method": "get",
+    "path": "/api/external/v2/purchase_requests",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getQuote",
+    "file": "getquote.md",
+    "method": "get",
+    "path": "/api/external/v2/quotes/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getQuoteAppendices",
+    "file": "getquoteappendices.md",
+    "method": "get",
+    "path": "/api/external/v2/quotes/{quote_id}/appendices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getQuoteChanges",
+    "file": "getquotechanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/quotes",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getQuoteInvoiceLines",
+    "file": "getquoteinvoicelines.md",
+    "method": "get",
+    "path": "/api/external/v2/quotes/{quote_id}/invoice_lines",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getQuoteInvoiceLineSections",
+    "file": "getquoteinvoicelinesections.md",
+    "method": "get",
+    "path": "/api/external/v2/quotes/{quote_id}/invoice_line_sections",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSepaMandate",
+    "file": "getsepamandate.md",
+    "method": "get",
+    "path": "/api/external/v2/sepa_mandates/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSepaMandates",
+    "file": "getsepamandates.md",
+    "method": "get",
+    "path": "/api/external/v2/sepa_mandates",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplier",
+    "file": "getsupplier.md",
+    "method": "get",
+    "path": "/api/external/v2/suppliers/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/bic",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "string",
+          "nullable": true
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/required",
+        "sdk": [
+          "created_at",
+          "emails",
+          "establishment_no",
+          "external_reference",
+          "iban",
+          "id",
+          "ledger_account",
+          "name",
+          "postal_address",
+          "reg_no",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "supplier_payment_method",
+          "updated_at",
+          "vat_number"
+        ],
+        "official": [
+          "bic",
+          "created_at",
+          "emails",
+          "establishment_no",
+          "external_reference",
+          "iban",
+          "id",
+          "ledger_account",
+          "name",
+          "postal_address",
+          "reg_no",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "supplier_payment_method",
+          "updated_at",
+          "vat_number"
+        ]
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/bic",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "The Bank Identifier Code (BIC) of the supplier's bank. `null` when the supplier has no BIC for its current IBAN.",
+          "type": "string",
+          "nullable": true,
+          "example": "BNPAFRPPXXX"
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/required",
+        "sdk": [
+          "id",
+          "name",
+          "establishment_no",
+          "reg_no",
+          "vat_number",
+          "ledger_account",
+          "emails",
+          "iban",
+          "postal_address",
+          "supplier_payment_method",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "external_reference",
+          "created_at",
+          "updated_at"
+        ],
+        "official": [
+          "id",
+          "name",
+          "establishment_no",
+          "reg_no",
+          "vat_number",
+          "ledger_account",
+          "emails",
+          "iban",
+          "bic",
+          "postal_address",
+          "supplier_payment_method",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "external_reference",
+          "created_at",
+          "updated_at"
+        ]
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierCategories",
+    "file": "getsuppliercategories.md",
+    "method": "get",
+    "path": "/api/external/v2/suppliers/{supplier_id}/categories",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierChanges",
+    "file": "getsupplierchanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/suppliers",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierInvoice",
+    "file": "getsupplierinvoice.md",
+    "method": "get",
+    "path": "/api/external/v2/supplier_invoices/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierInvoiceCategories",
+    "file": "getsupplierinvoicecategories.md",
+    "method": "get",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierInvoiceLines",
+    "file": "getsupplierinvoicelines.md",
+    "method": "get",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/invoice_lines",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/ledger_account",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "number": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "number",
+            "url"
+          ]
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/required",
+        "sdk": [
+          "amount",
+          "created_at",
+          "currency_amount",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "description",
+          "id",
+          "imputation_dates",
+          "label",
+          "performance_period",
+          "tax",
+          "updated_at",
+          "vat_rate"
+        ],
+        "official": [
+          "amount",
+          "created_at",
+          "currency_amount",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "description",
+          "id",
+          "imputation_dates",
+          "label",
+          "ledger_account",
+          "performance_period",
+          "tax",
+          "updated_at",
+          "vat_rate"
+        ]
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/ledger_account",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "Ledger account of the invoice line.",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "integer",
+              "format": "int64",
+              "example": 1255
+            },
+            "number": {
+              "description": "Ledger account number",
+              "type": "string",
+              "example": "706000"
+            },
+            "url": {
+              "description": "URL to get the ledger account.",
+              "type": "string",
+              "example": "https://app.pennylane.com/api/external/v2/ledger_accounts/1255"
+            }
+          },
+          "required": [
+            "id",
+            "number",
+            "url"
+          ]
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/required",
+        "sdk": [
+          "id",
+          "label",
+          "amount",
+          "currency_amount",
+          "description",
+          "vat_rate",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "tax",
+          "imputation_dates",
+          "performance_period",
+          "created_at",
+          "updated_at"
+        ],
+        "official": [
+          "id",
+          "label",
+          "amount",
+          "currency_amount",
+          "description",
+          "vat_rate",
+          "currency_amount_before_tax",
+          "currency_tax",
+          "tax",
+          "ledger_account",
+          "imputation_dates",
+          "performance_period",
+          "created_at",
+          "updated_at"
+        ]
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierInvoiceMatchedTransactions",
+    "file": "getsupplierinvoicematchedtransactions.md",
+    "method": "get",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/matched_transactions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierInvoicePayments",
+    "file": "getsupplierinvoicepayments.md",
+    "method": "get",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/payments",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierInvoices",
+    "file": "getsupplierinvoices.md",
+    "method": "get",
+    "path": "/api/external/v2/supplier_invoices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSupplierInvoicesChanges",
+    "file": "getsupplierinvoiceschanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/supplier_invoices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getSuppliers",
+    "file": "getsuppliers.md",
+    "method": "get",
+    "path": "/api/external/v2/suppliers",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/bic",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "string",
+          "nullable": true
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/required",
+        "sdk": [
+          "created_at",
+          "emails",
+          "establishment_no",
+          "external_reference",
+          "iban",
+          "id",
+          "ledger_account",
+          "name",
+          "postal_address",
+          "reg_no",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "supplier_payment_method",
+          "updated_at",
+          "vat_number"
+        ],
+        "official": [
+          "bic",
+          "created_at",
+          "emails",
+          "establishment_no",
+          "external_reference",
+          "iban",
+          "id",
+          "ledger_account",
+          "name",
+          "postal_address",
+          "reg_no",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "supplier_payment_method",
+          "updated_at",
+          "vat_number"
+        ]
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/properties/bic",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "The Bank Identifier Code (BIC) of the supplier's bank. `null` when the supplier has no BIC for its current IBAN.",
+          "type": "string",
+          "nullable": true,
+          "example": "BNPAFRPPXXX"
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/items/items/required",
+        "sdk": [
+          "id",
+          "name",
+          "establishment_no",
+          "reg_no",
+          "vat_number",
+          "ledger_account",
+          "emails",
+          "iban",
+          "postal_address",
+          "supplier_payment_method",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "external_reference",
+          "created_at",
+          "updated_at"
+        ],
+        "official": [
+          "id",
+          "name",
+          "establishment_no",
+          "reg_no",
+          "vat_number",
+          "ledger_account",
+          "emails",
+          "iban",
+          "bic",
+          "postal_address",
+          "supplier_payment_method",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "external_reference",
+          "created_at",
+          "updated_at"
+        ]
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getTransaction",
+    "file": "gettransaction.md",
+    "method": "get",
+    "path": "/api/external/v2/transactions/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getTransactionCategories",
+    "file": "gettransactioncategories.md",
+    "method": "get",
+    "path": "/api/external/v2/transactions/{transaction_id}/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getTransactionChanges",
+    "file": "gettransactionchanges.md",
+    "method": "get",
+    "path": "/api/external/v2/changelogs/transactions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getTransactionMatchedInvoices",
+    "file": "gettransactionmatchedinvoices.md",
+    "method": "get",
+    "path": "/api/external/v2/transactions/{transaction_id}/matched_invoices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getTransactions",
+    "file": "gettransactions.md",
+    "method": "get",
+    "path": "/api/external/v2/transactions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getTrialBalance",
+    "file": "gettrialbalance.md",
+    "method": "get",
+    "path": "/api/external/v2/trial_balance",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getWebhookSubscription",
+    "file": "getwebhooksubscription.md",
+    "method": "get",
+    "path": "/api/external/v2/webhook_subscriptions/{id}",
+    "official_updated_at": "2026-09-07T13:57:34.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "getWebhookSubscriptions",
+    "file": "getwebhooksubscriptions.md",
+    "method": "get",
+    "path": "/api/external/v2/webhook_subscriptions",
+    "official_updated_at": "2026-09-07T13:57:21.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "importCustomerInvoices",
+    "file": "importcustomerinvoices.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/import",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "importSupplierInvoice",
+    "file": "importsupplierinvoice.md",
+    "method": "post",
+    "path": "/api/external/v2/supplier_invoices/import",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "linkCreditNote",
+    "file": "linkcreditnote.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/{id}/link_credit_note",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "listCommercialDocuments",
+    "file": "listcommercialdocuments.md",
+    "method": "get",
+    "path": "/api/external/v2/commercial_documents",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "listQuotes",
+    "file": "listquotes.md",
+    "method": "get",
+    "path": "/api/external/v2/quotes",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "markAsPaidCustomerInvoice",
+    "file": "markaspaidcustomerinvoice.md",
+    "method": "put",
+    "path": "/api/external/v2/customer_invoices/{id}/mark_as_paid",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "markAsPaidCustomerInvoiceInstallment",
+    "file": "markaspaidcustomerinvoiceinstallment.md",
+    "method": "put",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/installments/{id}/mark_as_paid",
+    "official_updated_at": "2026-11-04T07:45:19.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postBankAccount",
+    "file": "postbankaccount.md",
+    "method": "post",
+    "path": "/api/external/v2/bank_accounts",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postBillingSubscriptions",
+    "file": "postbillingsubscriptions.md",
+    "method": "post",
+    "path": "/api/external/v2/billing_subscriptions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/201/content/application~1json/schema/properties/customer_invoice_data/properties/exchange_rate/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^-?\\d+(\\.\\d+)?$"
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/201/content/application~1json/schema/properties/customer_invoice_data/properties/exchange_rate/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^-?\\d+(\\.\\d+)?$"
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCategories",
+    "file": "postcategories.md",
+    "method": "post",
+    "path": "/api/external/v2/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCategoryGroups",
+    "file": "postcategorygroups.md",
+    "method": "post",
+    "path": "/api/external/v2/category_groups",
+    "official_updated_at": "2026-09-17T14:10:46.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCommercialDocumentAppendices",
+    "file": "postcommercialdocumentappendices.md",
+    "method": "post",
+    "path": "/api/external/v2/commercial_documents/{commercial_document_id}/appendices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCommercialDocuments",
+    "file": "postcommercialdocuments.md",
+    "method": "post",
+    "path": "/api/external/v2/commercial_documents",
+    "official_updated_at": "2026-09-25T10:08:55.000Z",
+    "diffs": [
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/items/oneOf/0/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      },
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/items/oneOf/1/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/items/oneOf/0/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "**Experimental** — under active development, may change without notice. Do not rely on this field in production integrations.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "description": "The `api_name` of the custom field",
+                "type": "string",
+                "example": "delivery_terms"
+              },
+              "value": {
+                "description": "Format depends on the field type: plain string for `text`; numeric string for `number` (e.g. `\"42.5\"`); ISO 8601 date for `date` (e.g. `\"2025-01-15\"`); option label for `single_select`; array of option labels for `multi_select`.",
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ],
+                "example": "Delivered at place"
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      },
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/items/oneOf/1/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "**Experimental** — under active development, may change without notice. Do not rely on this field in production integrations.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "description": "The `api_name` of the custom field",
+                "type": "string",
+                "example": "delivery_terms"
+              },
+              "value": {
+                "description": "Format depends on the field type: plain string for `text`; numeric string for `number` (e.g. `\"42.5\"`); ISO 8601 date for `date` (e.g. `\"2025-01-15\"`); option label for `single_select`; array of option labels for `multi_select`.",
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ],
+                "example": "Delivered at place"
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCompanyCustomer",
+    "file": "postcompanycustomer.md",
+    "method": "post",
+    "path": "/api/external/v2/company_customers",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCustomer",
+    "file": "postcustomer.md",
+    "method": "post",
+    "path": "/api/external/v2/customers",
+    "official_updated_at": "2026-10-14T07:36:30.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCustomerContact",
+    "file": "postcustomercontact.md",
+    "method": "post",
+    "path": "/api/external/v2/customers/{customer_id}/contacts",
+    "official_updated_at": "2026-09-25T13:17:34.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCustomerInvoiceAppendices",
+    "file": "postcustomerinvoiceappendices.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/appendices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCustomerInvoiceComment",
+    "file": "postcustomerinvoicecomment.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/comments",
+    "official_updated_at": "2026-11-13T13:22:11.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCustomerInvoiceMatchedTransactions",
+    "file": "postcustomerinvoicematchedtransactions.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/matched_transactions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postCustomerInvoices",
+    "file": "postcustomerinvoices.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postFileAttachments",
+    "file": "postfileattachments.md",
+    "method": "post",
+    "path": "/api/external/v2/file_attachments",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/requestBody/content/multipart~1form-data/schema/properties/filename/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^[^\\x00]*$"
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/requestBody/content/multipart~1form-data/schema/properties/filename/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^[^\\x00]*$"
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postGocardlessMandateAssociations",
+    "file": "postgocardlessmandateassociations.md",
+    "method": "post",
+    "path": "/api/external/v2/gocardless_mandates/{gocardless_mandate_id}/associations",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postGocardlessMandateCancellations",
+    "file": "postgocardlessmandatecancellations.md",
+    "method": "post",
+    "path": "/api/external/v2/gocardless_mandates/{gocardless_mandate_id}/cancellations",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postGocardlessMandateMailRequests",
+    "file": "postgocardlessmandatemailrequests.md",
+    "method": "post",
+    "path": "/api/external/v2/gocardless_mandates/mail_requests",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postIndividualCustomer",
+    "file": "postindividualcustomer.md",
+    "method": "post",
+    "path": "/api/external/v2/individual_customers",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postJournals",
+    "file": "postjournals.md",
+    "method": "post",
+    "path": "/api/external/v2/journals",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postLedgerAccounts",
+    "file": "postledgeraccounts.md",
+    "method": "post",
+    "path": "/api/external/v2/ledger_accounts",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postLedgerAttachments",
+    "file": "postledgerattachments.md",
+    "method": "post",
+    "path": "/api/external/v2/ledger_attachments",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postLedgerEntries",
+    "file": "postledgerentries.md",
+    "method": "post",
+    "path": "/api/external/v2/ledger_entries",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postLedgerEntryLinesLetter",
+    "file": "postledgerentrylinesletter.md",
+    "method": "post",
+    "path": "/api/external/v2/ledger_entry_lines/lettering",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postProAccountMandateMailRequests",
+    "file": "postproaccountmandatemailrequests.md",
+    "method": "post",
+    "path": "/api/external/v2/pro_account/mandate_requests",
+    "official_updated_at": "2026-06-18T13:30:26.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postProAccountMandateMigrations",
+    "file": "postproaccountmandatemigrations.md",
+    "method": "post",
+    "path": "/api/external/v2/pro_account/mandate_migrations",
+    "official_updated_at": "2026-06-18T13:30:12.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postProducts",
+    "file": "postproducts-1.md",
+    "method": "post",
+    "path": "/api/external/v2/products",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/ean_code",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "string",
+          "maxLength": 13,
+          "nullable": true,
+          "pattern": "^(\\d{8}|\\d{13})$"
+        }
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/ean_code",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "Product EAN code, 8 or 13 digits.\n\nRequires the purchase product catalog in the company plan and the advanced products and services catalog\nmodule; check `products_and_services_catalog` on `GET /api/external/v2/company/features`. Otherwise, the request returns 403.\n",
+          "type": "string",
+          "maxLength": 13,
+          "nullable": true,
+          "example": "3017620422003",
+          "pattern": "^(\\d{8}|\\d{13})$"
+        }
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postQuoteAppendices",
+    "file": "postquoteappendices.md",
+    "method": "post",
+    "path": "/api/external/v2/quotes/{quote_id}/appendices",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postQuotes",
+    "file": "postquotes.md",
+    "method": "post",
+    "path": "/api/external/v2/quotes",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postSepaMandates",
+    "file": "postsepamandates.md",
+    "method": "post",
+    "path": "/api/external/v2/sepa_mandates",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postSupplier",
+    "file": "postsupplier.md",
+    "method": "post",
+    "path": "/api/external/v2/suppliers",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/201/content/application~1json/schema/properties/bic",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "string",
+          "nullable": true
+        }
+      },
+      {
+        "path": "/responses/201/content/application~1json/schema/required",
+        "sdk": [
+          "created_at",
+          "emails",
+          "establishment_no",
+          "external_reference",
+          "iban",
+          "id",
+          "ledger_account",
+          "name",
+          "postal_address",
+          "reg_no",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "supplier_payment_method",
+          "updated_at",
+          "vat_number"
+        ],
+        "official": [
+          "bic",
+          "created_at",
+          "emails",
+          "establishment_no",
+          "external_reference",
+          "iban",
+          "id",
+          "ledger_account",
+          "name",
+          "postal_address",
+          "reg_no",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "supplier_payment_method",
+          "updated_at",
+          "vat_number"
+        ]
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/201/content/application~1json/schema/properties/bic",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "The Bank Identifier Code (BIC) of the supplier's bank. `null` when the supplier has no BIC for its current IBAN.",
+          "type": "string",
+          "nullable": true,
+          "example": "BNPAFRPPXXX"
+        }
+      },
+      {
+        "path": "/responses/201/content/application~1json/schema/required",
+        "sdk": [
+          "id",
+          "name",
+          "establishment_no",
+          "reg_no",
+          "vat_number",
+          "ledger_account",
+          "emails",
+          "iban",
+          "postal_address",
+          "supplier_payment_method",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "external_reference",
+          "created_at",
+          "updated_at"
+        ],
+        "official": [
+          "id",
+          "name",
+          "establishment_no",
+          "reg_no",
+          "vat_number",
+          "ledger_account",
+          "emails",
+          "iban",
+          "bic",
+          "postal_address",
+          "supplier_payment_method",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "external_reference",
+          "created_at",
+          "updated_at"
+        ]
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postSupplierInvoiceLinkedPurchaseRequests",
+    "file": "postsupplierinvoicelinkedpurchaserequests.md",
+    "method": "post",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/linked_purchase_requests",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postSupplierInvoiceMatchedTransactions",
+    "file": "postsupplierinvoicematchedtransactions.md",
+    "method": "post",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/matched_transactions",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "postWebhookSubscriptions",
+    "file": "postwebhooksubscriptions.md",
+    "method": "post",
+    "path": "/api/external/v2/webhook_subscriptions",
+    "official_updated_at": "2026-09-07T13:57:17.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putBillingSubscriptions",
+    "file": "putbillingsubscriptions.md",
+    "method": "put",
+    "path": "/api/external/v2/billing_subscriptions/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/customer_invoice_data/properties/exchange_rate/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^-?\\d+(\\.\\d+)?$"
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/customer_invoice_data/properties/exchange_rate/pattern",
+        "sdk": "<ABSENT>",
+        "official": "^-?\\d+(\\.\\d+)?$"
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putCategoryGroup",
+    "file": "putcategorygroup.md",
+    "method": "put",
+    "path": "/api/external/v2/category_groups/{id}",
+    "official_updated_at": "2026-09-17T14:10:46.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putCompanyCustomer",
+    "file": "putcompanycustomer.md",
+    "method": "put",
+    "path": "/api/external/v2/company_customers/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putCustomer",
+    "file": "putcustomer.md",
+    "method": "put",
+    "path": "/api/external/v2/customers/{id}",
+    "official_updated_at": "2026-10-14T07:37:21.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putCustomerCategories",
+    "file": "putcustomercategories.md",
+    "method": "put",
+    "path": "/api/external/v2/customers/{customer_id}/categories",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putCustomerContact",
+    "file": "putcustomercontact.md",
+    "method": "put",
+    "path": "/api/external/v2/customers/{customer_id}/contacts/{id}",
+    "official_updated_at": "2026-09-25T13:17:52.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putCustomerInvoiceCategories",
+    "file": "putcustomerinvoicecategories.md",
+    "method": "put",
+    "path": "/api/external/v2/customer_invoices/{customer_invoice_id}/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putIndividualCustomer",
+    "file": "putindividualcustomer.md",
+    "method": "put",
+    "path": "/api/external/v2/individual_customers/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putLedgerEntries",
+    "file": "putledgerentries.md",
+    "method": "put",
+    "path": "/api/external/v2/ledger_entries/{id}",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putLedgerEntryLinesCategories",
+    "file": "putledgerentrylinescategories.md",
+    "method": "put",
+    "path": "/api/external/v2/ledger_entry_lines/{ledger_entry_line_id}/categories",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putProduct",
+    "file": "putproduct.md",
+    "method": "put",
+    "path": "/api/external/v2/products/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/ean_code",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "string",
+          "maxLength": 13,
+          "nullable": true,
+          "pattern": "^(\\d{8}|\\d{13})$"
+        }
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/ean_code",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "Product EAN code, 8 or 13 digits. Omit the key to keep the current code; send `null` to remove it.\n\nRequires the purchase product catalog in the company plan and the advanced products and services catalog\nmodule; check `products_and_services_catalog` on `GET /api/external/v2/company/features`. Otherwise, the request returns 403.\n",
+          "type": "string",
+          "maxLength": 13,
+          "nullable": true,
+          "example": "3017620422003",
+          "pattern": "^(\\d{8}|\\d{13})$"
+        }
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putSepaMandate",
+    "file": "putsepamandate.md",
+    "method": "put",
+    "path": "/api/external/v2/sepa_mandates/{id}",
+    "official_updated_at": "2026-06-18T13:30:08.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putSupplier",
+    "file": "putsupplier.md",
+    "method": "put",
+    "path": "/api/external/v2/suppliers/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/bic",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "string",
+          "nullable": true
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/required",
+        "sdk": [
+          "created_at",
+          "emails",
+          "establishment_no",
+          "external_reference",
+          "iban",
+          "id",
+          "ledger_account",
+          "name",
+          "postal_address",
+          "reg_no",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "supplier_payment_method",
+          "updated_at",
+          "vat_number"
+        ],
+        "official": [
+          "bic",
+          "created_at",
+          "emails",
+          "establishment_no",
+          "external_reference",
+          "iban",
+          "id",
+          "ledger_account",
+          "name",
+          "postal_address",
+          "reg_no",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "supplier_payment_method",
+          "updated_at",
+          "vat_number"
+        ]
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/responses/200/content/application~1json/schema/properties/bic",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "The Bank Identifier Code (BIC) of the supplier's bank. `null` when the supplier has no BIC for its current IBAN.",
+          "type": "string",
+          "nullable": true,
+          "example": "BNPAFRPPXXX"
+        }
+      },
+      {
+        "path": "/responses/200/content/application~1json/schema/required",
+        "sdk": [
+          "id",
+          "name",
+          "establishment_no",
+          "reg_no",
+          "vat_number",
+          "ledger_account",
+          "emails",
+          "iban",
+          "postal_address",
+          "supplier_payment_method",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "external_reference",
+          "created_at",
+          "updated_at"
+        ],
+        "official": [
+          "id",
+          "name",
+          "establishment_no",
+          "reg_no",
+          "vat_number",
+          "ledger_account",
+          "emails",
+          "iban",
+          "bic",
+          "postal_address",
+          "supplier_payment_method",
+          "supplier_due_date_delay",
+          "supplier_due_date_rule",
+          "external_reference",
+          "created_at",
+          "updated_at"
+        ]
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putSupplierCategories",
+    "file": "putsuppliercategories.md",
+    "method": "put",
+    "path": "/api/external/v2/suppliers/{supplier_id}/categories",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putSupplierInvoice",
+    "file": "putsupplierinvoice.md",
+    "method": "put",
+    "path": "/api/external/v2/supplier_invoices/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putSupplierInvoiceCategories",
+    "file": "putsupplierinvoicecategories.md",
+    "method": "put",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putSupplierInvoiceEInvoiceStatus",
+    "file": "putsupplierinvoiceeinvoicestatus.md",
+    "method": "put",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/e_invoice_status",
+    "official_updated_at": "2026-04-20T19:51:24.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putTransactionCategories",
+    "file": "puttransactioncategories.md",
+    "method": "put",
+    "path": "/api/external/v2/transactions/{transaction_id}/categories",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "putWebhookSubscription",
+    "file": "putwebhooksubscription.md",
+    "method": "put",
+    "path": "/api/external/v2/webhook_subscriptions/{id}",
+    "official_updated_at": "2026-09-07T13:57:30.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "sendByEmailCommercialDocument",
+    "file": "sendbyemailcommercialdocument.md",
+    "method": "post",
+    "path": "/api/external/v2/commercial_documents/{id}/send_by_email",
+    "official_updated_at": "2026-10-01T08:57:17.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "sendByEmailCustomerInvoice",
+    "file": "sendbyemailcustomerinvoice.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/{id}/send_by_email",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "sendByEmailQuote",
+    "file": "sendbyemailquote.md",
+    "method": "post",
+    "path": "/api/external/v2/quotes/{id}/send_by_email",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "sendToPaCustomerInvoice",
+    "file": "sendtopacustomerinvoice.md",
+    "method": "post",
+    "path": "/api/external/v2/customer_invoices/{id}/send_to_pa",
+    "official_updated_at": "2026-06-18T12:33:37.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateCategory",
+    "file": "updatecategory.md",
+    "method": "put",
+    "path": "/api/external/v2/categories/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateCommercialDocument",
+    "file": "updatecommercialdocument.md",
+    "method": "put",
+    "path": "/api/external/v2/commercial_documents/{id}",
+    "official_updated_at": "2026-10-01T08:57:04.000Z",
+    "diffs": [
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/properties/create/items/oneOf/0/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      },
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/properties/create/items/oneOf/1/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      },
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/properties/update/items/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      }
+    ],
+    "text_diffs": [
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/properties/create/items/oneOf/0/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "**Experimental** — under active development, may change without notice. Do not rely on this field in production integrations.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "description": "The `api_name` of the custom field",
+                "type": "string",
+                "example": "delivery_terms"
+              },
+              "value": {
+                "description": "Format depends on the field type: plain string for `text`; numeric string for `number` (e.g. `\"42.5\"`); ISO 8601 date for `date` (e.g. `\"2025-01-15\"`); option label for `single_select`; array of option labels for `multi_select`.",
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ],
+                "example": "Delivered at place"
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      },
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/properties/create/items/oneOf/1/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "**Experimental** — under active development, may change without notice. Do not rely on this field in production integrations.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "description": "The `api_name` of the custom field",
+                "type": "string",
+                "example": "delivery_terms"
+              },
+              "value": {
+                "description": "Format depends on the field type: plain string for `text`; numeric string for `number` (e.g. `\"42.5\"`); ISO 8601 date for `date` (e.g. `\"2025-01-15\"`); option label for `single_select`; array of option labels for `multi_select`.",
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ],
+                "example": "Delivered at place"
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      },
+      {
+        "path": "/requestBody/content/application~1json/schema/properties/invoice_lines/properties/update/items/properties/custom_fields",
+        "sdk": "<ABSENT>",
+        "official": {
+          "description": "**Experimental** — under active development, may change without notice. Do not rely on this field in production integrations.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "description": "The `api_name` of the custom field",
+                "type": "string",
+                "example": "delivery_terms"
+              },
+              "value": {
+                "description": "Format depends on the field type: plain string for `text`; numeric string for `number` (e.g. `\"42.5\"`); ISO 8601 date for `date` (e.g. `\"2025-01-15\"`); option label for `single_select`; array of option labels for `multi_select`.",
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ],
+                "example": "Delivered at place"
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          }
+        }
+      }
+    ],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateCustomerInvoice",
+    "file": "updatecustomerinvoice.md",
+    "method": "put",
+    "path": "/api/external/v2/customer_invoices/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateImportedCustomerInvoice",
+    "file": "updateimportedcustomerinvoice.md",
+    "method": "put",
+    "path": "/api/external/v2/customer_invoices/{id}/update_imported",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateLedgerAccount",
+    "file": "updateledgeraccount.md",
+    "method": "put",
+    "path": "/api/external/v2/ledger_accounts/{id}",
+    "official_updated_at": "2026-07-08T07:28:10.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateQuote",
+    "file": "updatequote.md",
+    "method": "put",
+    "path": "/api/external/v2/quotes/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateStatusQuote",
+    "file": "updatestatusquote.md",
+    "method": "put",
+    "path": "/api/external/v2/quotes/{id}/update_status",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateSupplierInvoicePaymentStatus",
+    "file": "updatesupplierinvoicepaymentstatus.md",
+    "method": "put",
+    "path": "/api/external/v2/supplier_invoices/{supplier_invoice_id}/payment_status",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "updateTransaction",
+    "file": "updatetransaction.md",
+    "method": "put",
+    "path": "/api/external/v2/transactions/{id}",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  },
+  {
+    "operationId": "ValidateAccountingSupplierInvoice",
+    "file": "validateaccountingsupplierinvoice.md",
+    "method": "put",
+    "path": "/api/external/v2/supplier_invoices/{id}/validate_accounting",
+    "official_updated_at": "2026-05-27T09:29:13.000Z",
+    "diffs": [],
+    "text_diffs": [],
+    "server_diffs": []
+  }
+]
