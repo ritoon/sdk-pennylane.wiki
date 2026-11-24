@@ -1,0 +1,446 @@
+# Conformité de l’implémentation à la documentation Pennylane
+
+**Légende : ✅ complet · 🟡 partiel · ❌ absent**
+
+État au **24 novembre 2026**, pour la **Company API v2**, sur le [commit `a90a8fda3835`](https://github.com/ritoon/sdk-pennylane/commit/a90a8fda3835c9b1d102f23102a29dd7cec46bc5). Les API Firm et Firm Group distinctes ne font pas partie de ce SDK.
+
+Les rubriques, l’ordre et les noms anglais ci-dessous reproduisent l’[index officiel Pennylane](https://pennylane.readme.io/llms.txt) consulté à cette date. Aucun tri alphabétique ni traduction des intitulés n’est appliqué. Les chemins HTTP et méthodes Go proviennent du contrat embarqué ; le lien officiel permet de consulter le contrat publié.
+
+## Résultat de la vérification
+
+| Contrôle | Résultat |
+| --- | --- |
+| Endpoints HTTP de l’index officiel | 186 |
+| Endpoints présents dans le SDK | 186 / 186 |
+| Endpoints absents | 0 |
+| Tests de contrat HTTP par opération | 186 / 186 réussis |
+| Suite `go test ./...` | Réussie : SDK, exemples, générateur de documentation et générateur de contrat |
+| Comparaison exhaustive des champs avec les schémas officiels actuels | Non réalisée ; conformité complète non établie |
+| Validation sur l’API Pennylane réelle | Non réalisée |
+
+**La couverture des endpoints est complète ; la vérification de conformité est partielle.** Les 186 lignes sont donc 🟡. Cela ne signifie pas que 186 défauts ont été trouvés : les tests vérifient le contrat versionné, pas l’absence d’évolution de chaque schéma officiel. Les accès aux fiches Markdown détaillées ont notamment renvoyé des erreurs lors de cette session.
+
+## Signification des statuts
+
+- **✅ complet** : opération implémentée, comparaison de ses paramètres, corps et réponses avec un schéma officiel daté terminée sans écart non résolu, et tests correspondants réussis. Cela ne vaut pas certification Pennylane ni validation de tous les scénarios métier réels.
+- **🟡 partiel** : opération présente, mais écart connu ou vérification encore incomplète. Dans cette version du tableau, la réserve commune est la comparaison exhaustive avec le schéma officiel actuel.
+- **❌ absent** : aucune opération correspondante trouvée dans le SDK.
+
+La colonne **Implémentation / preuve** donne la méthode Go et sa fiche de contrat versionnée. « Test OK » désigne le sous-test `TestOperationHTTPContracts/<operationId>`. Il vérifie notamment méthode et chemin HTTP, contexte société, présence des paramètres de requête obligatoires, type de contenu, transport multipart et décodage des statuts déclarés. Ses réponses synthétiques ne valident pas tous les champs, unions, contraintes ou règles métier.
+
+Preuves : [contrat OpenAPI embarqué](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/internal/spec/company.json), [tests de contrat](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/contract_test.go), [client généré](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/api.gen.go), [adaptateurs multipart](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/multipart.go).
+
+## Tableau des endpoints
+
+
+### Accounting
+
+
+**Journals**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List journals | `GET /api/external/v2/journals` | [`GetJournalsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getJournals.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getjournals) |
+| 🟡 partiel | Retrieve a journal | `GET /api/external/v2/journals/{id}` | [`GetJournalWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getJournal.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getjournal) |
+| 🟡 partiel | Create a journal | `POST /api/external/v2/journals` | [`PostJournalsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postJournals.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postjournals) |
+
+**Ledger Accounts**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List Ledger Accounts | `GET /api/external/v2/ledger_accounts` | [`GetLedgerAccountsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerAccounts.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgeraccounts) |
+| 🟡 partiel | Get a ledger account | `GET /api/external/v2/ledger_accounts/{id}` | [`GetLedgerAccountWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerAccount.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgeraccount) |
+| 🟡 partiel | Create a ledger account | `POST /api/external/v2/ledger_accounts` | [`PostLedgerAccountsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postLedgerAccounts.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postledgeraccounts) |
+| 🟡 partiel | Update a ledger account | `PUT /api/external/v2/ledger_accounts/{id}` | [`UpdateLedgerAccountWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateLedgerAccount.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updateledgeraccount) |
+
+**Ledger Attachments**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Upload a file | `POST /api/external/v2/ledger_attachments` | [`PostLedgerAttachmentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postLedgerAttachments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postledgerattachments) |
+
+**Ledger Entries**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List Ledger Entries | `GET /api/external/v2/ledger_entries` | [`GetLedgerEntriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntries.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentries) |
+| 🟡 partiel | List ledger entry lines of a Ledger Entry | `GET /api/external/v2/ledger_entries/{ledger_entry_id}/ledger_entry_lines` | [`GetLedgerEntriesLedgerEntryLinesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntriesLedgerEntryLines.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentriesledgerentrylines) |
+| 🟡 partiel | Retrieve a Ledger entry | `GET /api/external/v2/ledger_entries/{id}` | [`GetLedgerEntryWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntry.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentry) |
+| 🟡 partiel | Create a ledger entry | `POST /api/external/v2/ledger_entries` | [`PostLedgerEntriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postLedgerEntries.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postledgerentries) |
+| 🟡 partiel | Update a ledger entry | `PUT /api/external/v2/ledger_entries/{id}` | [`PutLedgerEntriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putLedgerEntries.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putledgerentries) |
+| 🟡 partiel | List DMS files of a Ledger Entry | `GET /api/external/v2/ledger_entries/{ledger_entry_id}/dms_files` | [`GetLedgerEntriesDmsFilesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntriesDmsFiles.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentriesdmsfiles) |
+
+**Ledger Entry Lines**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List ledger entry lines | `GET /api/external/v2/ledger_entry_lines` | [`GetLedgerEntryLinesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntryLines.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentrylines) |
+| 🟡 partiel | Retrieve a Ledger entry line | `GET /api/external/v2/ledger_entry_lines/{id}` | [`GetLedgerEntryLineWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntryLine.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentryline) |
+| 🟡 partiel | List ledger entry lines lettered to a given ledger entry line | `GET /api/external/v2/ledger_entry_lines/{ledger_entry_line_id}/lettered_ledger_entry_lines` | [`GetLedgerEntryLinesLetteredLedgerEntryLinesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntryLinesLetteredLedgerEntryLines.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentrylinesletteredledgerentrylines) |
+| 🟡 partiel | List categories of a Ledger Entry line | `GET /api/external/v2/ledger_entry_lines/{ledger_entry_line_id}/categories` | [`GetLedgerEntryLinesCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntryLinesCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentrylinescategories) |
+| 🟡 partiel | Link Analytical Categories to a Ledger Entry line | `PUT /api/external/v2/ledger_entry_lines/{ledger_entry_line_id}/categories` | [`PutLedgerEntryLinesCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putLedgerEntryLinesCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putledgerentrylinescategories) |
+| 🟡 partiel | Letter ledger entry lines | `POST /api/external/v2/ledger_entry_lines/lettering` | [`PostLedgerEntryLinesLetterWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postLedgerEntryLinesLetter.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postledgerentrylinesletter) |
+| 🟡 partiel | Unletter ledger entry lines | `DELETE /api/external/v2/ledger_entry_lines/lettering` | [`DeleteLedgerEntryLinesUnletterWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/deleteLedgerEntryLinesUnletter.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/deleteledgerentrylinesunletter) |
+
+**Trial balance**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Get the trial balance | `GET /api/external/v2/trial_balance` | [`GetTrialBalanceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getTrialBalance.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/gettrialbalance) |
+
+**Fiscal years**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List Company's Fiscal Years | `GET /api/external/v2/fiscal_years` | [`CompanyFiscalYearsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/company-fiscal-years.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/company-fiscal-years) |
+
+### Accounting exports
+
+
+**Exports**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Create an Analytical General Ledger export | `POST /api/external/v2/exports/analytical_general_ledgers` | [`ExportAnalyticalGeneralLedgerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/exportAnalyticalGeneralLedger.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/exportanalyticalgeneralledger) |
+| 🟡 partiel | Retrieve an Analytical General Ledger export | `GET /api/external/v2/exports/analytical_general_ledgers/{id}` | [`GetAnalyticalGeneralLedgerExportWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getAnalyticalGeneralLedgerExport.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getanalyticalgeneralledgerexport) |
+| 🟡 partiel | Create a General Ledger export | `POST /api/external/v2/exports/general_ledgers` | [`ExportGeneralLedgerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/exportGeneralLedger.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/exportgeneralledger) |
+| 🟡 partiel | Retrieve a General Ledger export | `GET /api/external/v2/exports/general_ledgers/{id}` | [`GetGeneralLedgerExportWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getGeneralLedgerExport.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getgeneralledgerexport) |
+| 🟡 partiel | Create a FEC export | `POST /api/external/v2/exports/fecs` | [`ExportFecWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/exportFec.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/exportfec) |
+| 🟡 partiel | Retrieve a FEC export | `GET /api/external/v2/exports/fecs/{id}` | [`GetFecExportWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getFecExport.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getfecexport) |
+
+### Analytics
+
+
+**Category Groups**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List category groups | `GET /api/external/v2/category_groups` | [`GetCategoryGroupsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCategoryGroups.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcategorygroups) |
+| 🟡 partiel | Retrieve a category group | `GET /api/external/v2/category_groups/{id}` | [`GetCategoryGroupWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCategoryGroup.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcategorygroup) |
+
+**Categories**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List categories of a category group | `GET /api/external/v2/category_groups/{category_group_id}/categories` | [`GetCategoryGroupCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCategoryGroupCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcategorygroupcategories) |
+| 🟡 partiel | List categories | `GET /api/external/v2/categories` | [`GetCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcategories) |
+| 🟡 partiel | Retrieve a category | `GET /api/external/v2/categories/{id}` | [`GetCategoryWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCategory.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcategory) |
+| 🟡 partiel | Create a category | `POST /api/external/v2/categories` | [`PostCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcategories) |
+| 🟡 partiel | Update a category | `PUT /api/external/v2/categories/{id}` | [`UpdateCategoryWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateCategory.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updatecategory) |
+
+### Billing Subscriptions
+
+
+**Billing Subscriptions**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List billing subscriptions | `GET /api/external/v2/billing_subscriptions` | [`GetBillingSubscriptionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getBillingSubscriptions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getbillingsubscriptions) |
+| 🟡 partiel | Get a billing subscription | `GET /api/external/v2/billing_subscriptions/{id}` | [`GetBillingSubscriptionWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getBillingSubscription.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getbillingsubscription) |
+| 🟡 partiel | Create a billing subscription | `POST /api/external/v2/billing_subscriptions` | [`PostBillingSubscriptionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postBillingSubscriptions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postbillingsubscriptions) |
+| 🟡 partiel | Update a billing subscription | `PUT /api/external/v2/billing_subscriptions/{id}` | [`PutBillingSubscriptionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putBillingSubscriptions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putbillingsubscriptions) |
+| 🟡 partiel | List invoice lines for a billing subscription | `GET /api/external/v2/billing_subscriptions/{billing_subscription_id}/invoice_lines` | [`GetBillingSubscriptionInvoiceLinesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getBillingSubscriptionInvoiceLines.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getbillingsubscriptioninvoicelines) |
+| 🟡 partiel | List the invoice line sections of a billing subscription | `GET /api/external/v2/billing_subscriptions/{billing_subscription_id}/invoice_line_sections` | [`GetBillingSubscriptionInvoiceLineSectionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getBillingSubscriptionInvoiceLineSections.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getbillingsubscriptioninvoicelinesections) |
+
+### Changelogs
+
+
+**Changelogs**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Get customer invoices changes events | `GET /api/external/v2/changelogs/customer_invoices` | [`GetCustomerInvoicesChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoicesChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoiceschanges) |
+| 🟡 partiel | Get supplier invoices changes events | `GET /api/external/v2/changelogs/supplier_invoices` | [`GetSupplierInvoicesChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierInvoicesChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplierinvoiceschanges) |
+| 🟡 partiel | Get customer changes events | `GET /api/external/v2/changelogs/customers` | [`GetCustomerChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerchanges) |
+| 🟡 partiel | Get supplier changes events | `GET /api/external/v2/changelogs/suppliers` | [`GetSupplierChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplierchanges) |
+| 🟡 partiel | Get product change events | `GET /api/external/v2/changelogs/products` | [`GetProductChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getProductChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getproductchanges) |
+| 🟡 partiel | Get ledger entry line change events | `GET /api/external/v2/changelogs/ledger_entry_lines` | [`GetLedgerEntryLineChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntryLineChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentrylinechanges) |
+| 🟡 partiel | Get transaction change events | `GET /api/external/v2/changelogs/transactions` | [`GetTransactionChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getTransactionChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/gettransactionchanges) |
+| 🟡 partiel | Get quotes changes events | `GET /api/external/v2/changelogs/quotes` | [`GetQuoteChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getQuoteChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getquotechanges) |
+| 🟡 partiel | Get ledger entry change events | `GET /api/external/v2/changelogs/ledger_entries` | [`GetLedgerEntriesChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntriesChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentrieschanges) |
+| 🟡 partiel | Get ledger entry line category change events | `GET /api/external/v2/changelogs/ledger_entry_lines_categories` | [`GetLedgerEntryLinesCategoryChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntryLinesCategoryChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentrylinescategorychanges) |
+| 🟡 partiel | Get ledger entry category change events | `GET /api/external/v2/changelogs/ledger_entries_categories` | [`GetLedgerEntriesCategoryChangesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getLedgerEntriesCategoryChanges.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getledgerentriescategorychanges) |
+
+### COMMERCIAL DOCUMENTS
+
+
+**Commercial Documents**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List commercial documents | `GET /api/external/v2/commercial_documents` | [`ListCommercialDocumentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/listCommercialDocuments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/listcommercialdocuments) |
+| 🟡 partiel | Update a commercial document | `PUT /api/external/v2/commercial_documents/{id}` | [`UpdateCommercialDocumentWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateCommercialDocument.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updatecommercialdocument) |
+| 🟡 partiel | Retrieve a commercial document | `GET /api/external/v2/commercial_documents/{id}` | [`GetCommercialDocumentWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCommercialDocument.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcommercialdocument) |
+| 🟡 partiel | List invoice line sections for a commercial document | `GET /api/external/v2/commercial_documents/{commercial_document_id}/invoice_line_sections` | [`GetCommercialDocumentInvoiceLineSectionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCommercialDocumentInvoiceLineSections.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcommercialdocumentinvoicelinesections) |
+| 🟡 partiel | List invoice lines for a commercial document | `GET /api/external/v2/commercial_documents/{commercial_document_id}/invoice_lines` | [`GetCommercialDocumentInvoiceLinesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCommercialDocumentInvoiceLines.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcommercialdocumentinvoicelines) |
+| 🟡 partiel | List appendices of a commercial document | `GET /api/external/v2/commercial_documents/{commercial_document_id}/appendices` | [`GetCommercialDocumentAppendicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCommercialDocumentAppendices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcommercialdocumentappendices) |
+| 🟡 partiel | Create a commercial document | `POST /api/external/v2/commercial_documents` | [`PostCommercialDocumentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCommercialDocuments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcommercialdocuments) |
+| 🟡 partiel | Upload an appendix for a commercial document | `POST /api/external/v2/commercial_documents/{commercial_document_id}/appendices` | [`PostCommercialDocumentAppendicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCommercialDocumentAppendices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcommercialdocumentappendices) |
+| 🟡 partiel | Send a commercial document by email | `POST /api/external/v2/commercial_documents/{id}/send_by_email` | [`SendByEmailCommercialDocumentWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/sendByEmailCommercialDocument.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/sendbyemailcommercialdocument) |
+
+**Category Groups**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Create a category group | `POST /api/external/v2/category_groups` | [`PostCategoryGroupsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCategoryGroups.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcategorygroups) |
+| 🟡 partiel | Update a category group | `PUT /api/external/v2/category_groups/{id}` | [`PutCategoryGroupWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putCategoryGroup.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putcategorygroup) |
+
+### COMPANY
+
+
+**Company**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Company features | `GET /api/external/v2/company/features` | [`GetCompanyFeaturesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCompanyFeatures.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcompanyfeatures) |
+
+### Customer Invoices
+
+
+**Customer Invoices**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List customer invoices | `GET /api/external/v2/customer_invoices` | [`GetCustomerInvoicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoices) |
+| 🟡 partiel | List invoice line sections for a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/invoice_line_sections` | [`GetCustomerInvoiceInvoiceLineSectionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceInvoiceLineSections.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoiceinvoicelinesections) |
+| 🟡 partiel | List invoice lines for a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/invoice_lines` | [`GetCustomerInvoiceInvoiceLinesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceInvoiceLines.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoiceinvoicelines) |
+| 🟡 partiel | List payments for a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/payments` | [`GetCustomerInvoicePaymentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoicePayments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoicepayments) |
+| 🟡 partiel | List matched transactions for a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/matched_transactions` | [`GetCustomerInvoiceMatchedTransactionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceMatchedTransactions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoicematchedtransactions) |
+| 🟡 partiel | List appendices of a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/appendices` | [`GetCustomerInvoiceAppendicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceAppendices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoiceappendices) |
+| 🟡 partiel | List categories of a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/categories` | [`GetCustomerInvoiceCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoicecategories) |
+| 🟡 partiel | Retrieve a customer invoice | `GET /api/external/v2/customer_invoices/{id}` | [`GetCustomerInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoice) |
+| 🟡 partiel | Upload an appendix for a customer invoice | `POST /api/external/v2/customer_invoices/{customer_invoice_id}/appendices` | [`PostCustomerInvoiceAppendicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCustomerInvoiceAppendices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcustomerinvoiceappendices) |
+| 🟡 partiel | Send a customer invoice by email | `POST /api/external/v2/customer_invoices/{id}/send_by_email` | [`SendByEmailCustomerInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/sendByEmailCustomerInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/sendbyemailcustomerinvoice) |
+| 🟡 partiel | Create a customer invoice | `POST /api/external/v2/customer_invoices` | [`PostCustomerInvoicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCustomerInvoices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcustomerinvoices) |
+| 🟡 partiel | Import an invoice with file attached | `POST /api/external/v2/customer_invoices/import` | [`ImportCustomerInvoicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/importCustomerInvoices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/importcustomerinvoices) |
+| 🟡 partiel | Link a credit note to a customer invoice | `POST /api/external/v2/customer_invoices/{id}/link_credit_note` | [`LinkCreditNoteWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/linkCreditNote.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/linkcreditnote) |
+| 🟡 partiel | Create a customer invoice from a quote | `POST /api/external/v2/customer_invoices/create_from_quote` | [`CreateCustomerInvoiceFromQuoteWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/createCustomerInvoiceFromQuote.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/createcustomerinvoicefromquote) |
+| 🟡 partiel | Import a customer e-invoice | `POST /api/external/v2/customer_invoices/e_invoices/imports` | [`CreateCustomerInvoiceEInvoiceImportWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/createCustomerInvoiceEInvoiceImport.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/createcustomerinvoiceeinvoiceimport) |
+| 🟡 partiel | Send a customer e-invoice to PA | `POST /api/external/v2/customer_invoices/{id}/send_to_pa` | [`SendToPaCustomerInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/sendToPaCustomerInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/sendtopacustomerinvoice) |
+| 🟡 partiel | Update a customer invoice | `PUT /api/external/v2/customer_invoices/{id}` | [`UpdateCustomerInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateCustomerInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updatecustomerinvoice) |
+| 🟡 partiel | Mark a customer invoice as paid | `PUT /api/external/v2/customer_invoices/{id}/mark_as_paid` | [`MarkAsPaidCustomerInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/markAsPaidCustomerInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/markaspaidcustomerinvoice) |
+| 🟡 partiel | Categorize a customer invoice | `PUT /api/external/v2/customer_invoices/{customer_invoice_id}/categories` | [`PutCustomerInvoiceCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putCustomerInvoiceCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putcustomerinvoicecategories) |
+| 🟡 partiel | Update an Imported customer invoice | `PUT /api/external/v2/customer_invoices/{id}/update_imported` | [`UpdateImportedCustomerInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateImportedCustomerInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updateimportedcustomerinvoice) |
+| 🟡 partiel | Turn the draft invoice into a finalized invoice. | `PUT /api/external/v2/customer_invoices/{id}/finalize` | [`FinalizeCustomerInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/finalizeCustomerInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/finalizecustomerinvoice) |
+| 🟡 partiel | Delete draft invoice | `DELETE /api/external/v2/customer_invoices/{id}` | [`DeleteCustomerInvoicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/deleteCustomerInvoices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/deletecustomerinvoices) |
+| 🟡 partiel | List custom header fields for a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/custom_header_fields` | [`GetCustomerInvoiceCustomHeaderFieldsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceCustomHeaderFields.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoicecustomheaderfields) |
+
+**Products**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List products | `GET /api/external/v2/products` | [`GetProductsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getProducts.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getproducts) |
+| 🟡 partiel | Retrieve a product | `GET /api/external/v2/products/{id}` | [`GetProductWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getProduct.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getproduct) |
+| 🟡 partiel | Create a product | `POST /api/external/v2/products` | [`PostProductsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postProducts.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postproducts-1) |
+| 🟡 partiel | Update a product | `PUT /api/external/v2/products/{id}` | [`PutProductWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putProduct.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putproduct) |
+
+**Customer Invoice Templates**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List customer invoice templates | `GET /api/external/v2/customer_invoice_templates` | [`GetCustomerInvoiceTemplatesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceTemplates.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoicetemplates) |
+
+**Customers**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Delete a contact of a customer | `DELETE /api/external/v2/customers/{customer_id}/contacts/{id}` | [`DeleteCustomerContactWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/deleteCustomerContact.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/deletecustomercontact) |
+| 🟡 partiel | Update a contact of a customer | `PUT /api/external/v2/customers/{customer_id}/contacts/{id}` | [`PutCustomerContactWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putCustomerContact.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putcustomercontact) |
+| 🟡 partiel | Create a contact of a customer | `POST /api/external/v2/customers/{customer_id}/contacts` | [`PostCustomerContactWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCustomerContact.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcustomercontact) |
+| 🟡 partiel | Retrieve a contact of a customer | `GET /api/external/v2/customers/{customer_id}/contacts/{id}` | [`GetCustomerContactWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerContact.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomercontact) |
+| 🟡 partiel | List contacts of a customer | `GET /api/external/v2/customers/{customer_id}/contacts` | [`GetCustomerContactsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerContacts.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomercontacts) |
+| 🟡 partiel | Retrieve a company customer | `GET /api/external/v2/company_customers/{id}` | [`GetCompanyCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCompanyCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcompanycustomer) |
+| 🟡 partiel | Retrieve an individual customer | `GET /api/external/v2/individual_customers/{id}` | [`GetIndividualCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getIndividualCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getindividualcustomer) |
+| 🟡 partiel | List customers (company and individual) | `GET /api/external/v2/customers` | [`GetCustomersWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomers.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomers) |
+| 🟡 partiel | Retrieve a customer | `GET /api/external/v2/customers/{id}` | [`GetCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomer) |
+| 🟡 partiel | List eligible electronic billing addresses for a customer | `GET /api/external/v2/customers/{customer_id}/electronic_billing_addresses` | [`GetCustomerElectronicBillingAddressesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerElectronicBillingAddresses.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerelectronicbillingaddresses) |
+| 🟡 partiel | Create a customer (company or individual) | `POST /api/external/v2/customers` | [`PostCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcustomer) |
+| 🟡 partiel | Create a company customer | `POST /api/external/v2/company_customers` | [`PostCompanyCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCompanyCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcompanycustomer) |
+| 🟡 partiel | Create an individual customer | `POST /api/external/v2/individual_customers` | [`PostIndividualCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postIndividualCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postindividualcustomer) |
+| 🟡 partiel | Update a customer (company or individual) | `PUT /api/external/v2/customers/{id}` | [`PutCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putcustomer) |
+| 🟡 partiel | Update a company customer | `PUT /api/external/v2/company_customers/{id}` | [`PutCompanyCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putCompanyCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putcompanycustomer) |
+| 🟡 partiel | Update an individual customer | `PUT /api/external/v2/individual_customers/{id}` | [`PutIndividualCustomerWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putIndividualCustomer.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putindividualcustomer) |
+| 🟡 partiel | List categories of a customer | `GET /api/external/v2/customers/{customer_id}/categories` | [`GetCustomerCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomercategories) |
+| 🟡 partiel | Categorize a customer | `PUT /api/external/v2/customers/{customer_id}/categories` | [`PutCustomerCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putCustomerCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putcustomercategories) |
+
+### File upload
+
+
+**File Attachments**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Upload a file | `POST /api/external/v2/file_attachments` | [`PostFileAttachmentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postFileAttachments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postfileattachments) |
+
+### Mandates
+
+
+**Mandates**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Create a SEPA mandate | `POST /api/external/v2/sepa_mandates` | [`PostSepaMandatesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postSepaMandates.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postsepamandates) |
+| 🟡 partiel | List SEPA mandates | `GET /api/external/v2/sepa_mandates` | [`GetSepaMandatesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSepaMandates.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsepamandates) |
+| 🟡 partiel | Get a SEPA mandate | `GET /api/external/v2/sepa_mandates/{id}` | [`GetSepaMandateWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSepaMandate.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsepamandate) |
+| 🟡 partiel | List mandate migration candidates | `GET /api/external/v2/pro_account/mandate_migrations` | [`GetProAccountMandateMigrationsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getProAccountMandateMigrations.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getproaccountmandatemigrations) |
+| 🟡 partiel | Send a Pro Account SEPA mandate request | `POST /api/external/v2/pro_account/mandate_requests` | [`PostProAccountMandateMailRequestsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postProAccountMandateMailRequests.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postproaccountmandatemailrequests) |
+| 🟡 partiel | Migrate a mandate to Pro Account | `POST /api/external/v2/pro_account/mandate_migrations` | [`PostProAccountMandateMigrationsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postProAccountMandateMigrations.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postproaccountmandatemigrations) |
+| 🟡 partiel | Update a SEPA mandate | `PUT /api/external/v2/sepa_mandates/{id}` | [`PutSepaMandateWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putSepaMandate.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putsepamandate) |
+| 🟡 partiel | List Pro Account payment mandates | `GET /api/external/v2/pro_account/mandates` | [`GetProAccountMandatesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getProAccountMandates.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getproaccountmandates) |
+| 🟡 partiel | Delete a SEPA mandate | `DELETE /api/external/v2/sepa_mandates/{id}` | [`DeleteSepaMandateWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/deleteSepaMandate.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/deletesepamandate) |
+| 🟡 partiel | List gocardless mandates | `GET /api/external/v2/gocardless_mandates` | [`GetGocardlessMandatesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getGocardlessMandates.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getgocardlessmandates) |
+| 🟡 partiel | Get a Gocardless mandate | `GET /api/external/v2/gocardless_mandates/{id}` | [`GetGocardlessMandateWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getGocardlessMandate.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getgocardlessmandate) |
+| 🟡 partiel | Send a GoCardless mandate email request | `POST /api/external/v2/gocardless_mandates/mail_requests` | [`PostGocardlessMandateMailRequestsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postGocardlessMandateMailRequests.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postgocardlessmandatemailrequests) |
+| 🟡 partiel | Associate a GoCardless mandate to a customer | `POST /api/external/v2/gocardless_mandates/{gocardless_mandate_id}/associations` | [`PostGocardlessMandateAssociationsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postGocardlessMandateAssociations.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postgocardlessmandateassociations) |
+| 🟡 partiel | Cancel a Gocardless mandate | `POST /api/external/v2/gocardless_mandates/{gocardless_mandate_id}/cancellations` | [`PostGocardlessMandateCancellationsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postGocardlessMandateCancellations.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postgocardlessmandatecancellations) |
+
+### QUOTES
+
+
+**Quotes**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List quotes | `GET /api/external/v2/quotes` | [`ListQuotesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/listQuotes.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/listquotes) |
+| 🟡 partiel | Retrieve a quote | `GET /api/external/v2/quotes/{id}` | [`GetQuoteWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getQuote.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getquote) |
+| 🟡 partiel | List invoice line sections for a quote | `GET /api/external/v2/quotes/{quote_id}/invoice_line_sections` | [`GetQuoteInvoiceLineSectionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getQuoteInvoiceLineSections.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getquoteinvoicelinesections) |
+| 🟡 partiel | List invoice lines for a quote | `GET /api/external/v2/quotes/{quote_id}/invoice_lines` | [`GetQuoteInvoiceLinesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getQuoteInvoiceLines.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getquoteinvoicelines) |
+| 🟡 partiel | List appendices of a quote | `GET /api/external/v2/quotes/{quote_id}/appendices` | [`GetQuoteAppendicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getQuoteAppendices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getquoteappendices) |
+| 🟡 partiel | Create a quote | `POST /api/external/v2/quotes` | [`PostQuotesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postQuotes.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postquotes) |
+| 🟡 partiel | Upload an appendix for a quote | `POST /api/external/v2/quotes/{quote_id}/appendices` | [`PostQuoteAppendicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postQuoteAppendices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postquoteappendices) |
+| 🟡 partiel | Send a quote by email | `POST /api/external/v2/quotes/{id}/send_by_email` | [`SendByEmailQuoteWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/sendByEmailQuote.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/sendbyemailquote) |
+| 🟡 partiel | Update a quote | `PUT /api/external/v2/quotes/{id}` | [`UpdateQuoteWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateQuote.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updatequote) |
+| 🟡 partiel | Update status of a quote | `PUT /api/external/v2/quotes/{id}/update_status` | [`UpdateStatusQuoteWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateStatusQuote.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updatestatusquote) |
+
+### Supplier invoices
+
+
+**Supplier Invoices**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List invoice lines for a supplier invoice | `GET /api/external/v2/supplier_invoices/{supplier_invoice_id}/invoice_lines` | [`GetSupplierInvoiceLinesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierInvoiceLines.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplierinvoicelines) |
+| 🟡 partiel | List supplier invoices | `GET /api/external/v2/supplier_invoices` | [`GetSupplierInvoicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierInvoices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplierinvoices) |
+| 🟡 partiel | Retrieve a supplier invoice | `GET /api/external/v2/supplier_invoices/{id}` | [`GetSupplierInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplierinvoice) |
+| 🟡 partiel | List categories of a supplier invoice | `GET /api/external/v2/supplier_invoices/{supplier_invoice_id}/categories` | [`GetSupplierInvoiceCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierInvoiceCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplierinvoicecategories) |
+| 🟡 partiel | List payments for a supplier invoice | `GET /api/external/v2/supplier_invoices/{supplier_invoice_id}/payments` | [`GetSupplierInvoicePaymentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierInvoicePayments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplierinvoicepayments) |
+| 🟡 partiel | List matched transactions for a supplier invoice | `GET /api/external/v2/supplier_invoices/{supplier_invoice_id}/matched_transactions` | [`GetSupplierInvoiceMatchedTransactionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierInvoiceMatchedTransactions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplierinvoicematchedtransactions) |
+| 🟡 partiel | Import a supplier invoice with a file attached | `POST /api/external/v2/supplier_invoices/import` | [`ImportSupplierInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/importSupplierInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/importsupplierinvoice) |
+| 🟡 partiel | Link a purchase request to a supplier invoice | `POST /api/external/v2/supplier_invoices/{supplier_invoice_id}/linked_purchase_requests` | [`PostSupplierInvoiceLinkedPurchaseRequestsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postSupplierInvoiceLinkedPurchaseRequests.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postsupplierinvoicelinkedpurchaserequests) |
+| 🟡 partiel | Import a supplier e-invoice | `POST /api/external/v2/supplier_invoices/e_invoices/imports` | [`CreateSupplierInvoiceEInvoiceImportWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/createSupplierInvoiceEInvoiceImport.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/createsupplierinvoiceeinvoiceimport) |
+| 🟡 partiel | Update a supplier invoice | `PUT /api/external/v2/supplier_invoices/{id}` | [`PutSupplierInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putSupplierInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putsupplierinvoice) |
+| 🟡 partiel | Categorize a supplier invoice | `PUT /api/external/v2/supplier_invoices/{supplier_invoice_id}/categories` | [`PutSupplierInvoiceCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putSupplierInvoiceCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putsupplierinvoicecategories) |
+| 🟡 partiel | Update a supplier invoice payment status | `PUT /api/external/v2/supplier_invoices/{supplier_invoice_id}/payment_status` | [`UpdateSupplierInvoicePaymentStatusWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateSupplierInvoicePaymentStatus.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updatesupplierinvoicepaymentstatus) |
+| 🟡 partiel | Validate the accounting of a supplier invoice | `PUT /api/external/v2/supplier_invoices/{id}/validate_accounting` | [`ValidateAccountingSupplierInvoiceWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/ValidateAccountingSupplierInvoice.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/validateaccountingsupplierinvoice) |
+| 🟡 partiel | Update e-invoice status for a supplier invoice | `PUT /api/external/v2/supplier_invoices/{supplier_invoice_id}/e_invoice_status` | [`PutSupplierInvoiceEInvoiceStatusWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putSupplierInvoiceEInvoiceStatus.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putsupplierinvoiceeinvoicestatus) |
+
+**Purchase Requests**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List purchase requests | `GET /api/external/v2/purchase_requests` | [`GetPurchaseRequestsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getPurchaseRequests.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getpurchaserequests) |
+| 🟡 partiel | Retrieve a purchase request | `GET /api/external/v2/purchase_requests/{id}` | [`GetPurchaseRequestWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getPurchaseRequest.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getpurchaserequest) |
+| 🟡 partiel | Import a purchase order. | `POST /api/external/v2/purchase_requests/imports` | [`CreatePurchaseRequestImportWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/createPurchaseRequestImport.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/createpurchaserequestimport) |
+
+**Suppliers**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List suppliers | `GET /api/external/v2/suppliers` | [`GetSuppliersWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSuppliers.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsuppliers) |
+| 🟡 partiel | Retrieve a supplier | `GET /api/external/v2/suppliers/{id}` | [`GetSupplierWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplier.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsupplier) |
+| 🟡 partiel | Create a Supplier | `POST /api/external/v2/suppliers` | [`PostSupplierWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postSupplier.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postsupplier) |
+| 🟡 partiel | Update a supplier | `PUT /api/external/v2/suppliers/{id}` | [`PutSupplierWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putSupplier.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putsupplier) |
+| 🟡 partiel | List categories of a supplier | `GET /api/external/v2/suppliers/{supplier_id}/categories` | [`GetSupplierCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getSupplierCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getsuppliercategories) |
+| 🟡 partiel | Categorize a supplier | `PUT /api/external/v2/suppliers/{supplier_id}/categories` | [`PutSupplierCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putSupplierCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putsuppliercategories) |
+
+### Transactions
+
+
+**Bank accounts**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List bank establishments | `GET /api/external/v2/bank_establishments` | [`GetBankEstablishmentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getBankEstablishments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getbankestablishments) |
+| 🟡 partiel | List bank accounts | `GET /api/external/v2/bank_accounts` | [`GetBankAccountsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getBankAccounts.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getbankaccounts) |
+| 🟡 partiel | Retrieve a bank account | `GET /api/external/v2/bank_accounts/{id}` | [`GetBankAccountWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getBankAccount.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getbankaccount) |
+| 🟡 partiel | Create a bank account | `POST /api/external/v2/bank_accounts` | [`PostBankAccountWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postBankAccount.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postbankaccount) |
+
+**Transactions**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List transactions | `GET /api/external/v2/transactions` | [`GetTransactionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getTransactions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/gettransactions) |
+| 🟡 partiel | Retrieve a transaction | `GET /api/external/v2/transactions/{id}` | [`GetTransactionWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getTransaction.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/gettransaction) |
+| 🟡 partiel | List invoices matched to a bank transaction | `GET /api/external/v2/transactions/{transaction_id}/matched_invoices` | [`GetTransactionMatchedInvoicesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getTransactionMatchedInvoices.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/gettransactionmatchedinvoices) |
+| 🟡 partiel | List categories of a bank transaction | `GET /api/external/v2/transactions/{transaction_id}/categories` | [`GetTransactionCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getTransactionCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/gettransactioncategories) |
+| 🟡 partiel | Create a transaction | `POST /api/external/v2/transactions` | [`CreateTransactionWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/createTransaction.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/createtransaction) |
+| 🟡 partiel | Match a transaction to a customer invoice | `POST /api/external/v2/customer_invoices/{customer_invoice_id}/matched_transactions` | [`PostCustomerInvoiceMatchedTransactionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCustomerInvoiceMatchedTransactions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcustomerinvoicematchedtransactions) |
+| 🟡 partiel | Match a transaction to a supplier invoice | `POST /api/external/v2/supplier_invoices/{supplier_invoice_id}/matched_transactions` | [`PostSupplierInvoiceMatchedTransactionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postSupplierInvoiceMatchedTransactions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postsupplierinvoicematchedtransactions) |
+| 🟡 partiel | Categorize a bank transaction | `PUT /api/external/v2/transactions/{transaction_id}/categories` | [`PutTransactionCategoriesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putTransactionCategories.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/puttransactioncategories) |
+| 🟡 partiel | Update a transaction | `PUT /api/external/v2/transactions/{id}` | [`UpdateTransactionWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/updateTransaction.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/updatetransaction) |
+| 🟡 partiel | Unmatch a transaction to a customer invoice | `DELETE /api/external/v2/customer_invoices/{customer_invoice_id}/matched_transactions/{id}` | [`DeleteCustomerInvoiceMatchedTransactionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/deleteCustomerInvoiceMatchedTransactions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/deletecustomerinvoicematchedtransactions) |
+| 🟡 partiel | Unmatch a transaction to a supplier invoice | `DELETE /api/external/v2/supplier_invoices/{supplier_invoice_id}/matched_transactions/{id}` | [`DeleteSupplierInvoiceMatchedTransactionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/deleteSupplierInvoiceMatchedTransactions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/deletesupplierinvoicematchedtransactions) |
+
+### Users
+
+
+**Users**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | User Profile | `GET /api/external/v2/me` | [`GetMeWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getMe.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getme) |
+
+### PA Registrations
+
+
+**PA Registrations**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List PA Registrations | `GET /api/external/v2/pa_registrations` | [`GetPaRegistrationsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getPaRegistrations.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getparegistrations) |
+
+### Webhooks
+
+
+**Webhook Subscriptions**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | Get a webhook subscription | `GET /api/external/v2/webhook_subscriptions/{id}` | [`GetWebhookSubscriptionWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getWebhookSubscription.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getwebhooksubscription) |
+| 🟡 partiel | Update a webhook subscription | `PUT /api/external/v2/webhook_subscriptions/{id}` | [`PutWebhookSubscriptionWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/putWebhookSubscription.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/putwebhooksubscription) |
+| 🟡 partiel | Delete a webhook subscription | `DELETE /api/external/v2/webhook_subscriptions/{id}` | [`DeleteWebhookSubscriptionWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/deleteWebhookSubscription.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/deletewebhooksubscription) |
+| 🟡 partiel | List webhook subscriptions | `GET /api/external/v2/webhook_subscriptions` | [`GetWebhookSubscriptionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getWebhookSubscriptions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getwebhooksubscriptions) |
+| 🟡 partiel | Create a webhook subscription | `POST /api/external/v2/webhook_subscriptions` | [`PostWebhookSubscriptionsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postWebhookSubscriptions.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postwebhooksubscriptions) |
+
+**Webhook Events**
+
+- [supplier_invoice.e_invoicing_received](https://pennylane.readme.io/reference/supplier_invoicee_invoicing_received) — événement reçu, hors décompte des endpoints HTTP ; prise en charge du récepteur non évaluée ici.
+- [customer_invoice.e_invoicing_status_updated](https://pennylane.readme.io/reference/customer_invoicee_invoicing_status_updated) — événement reçu, hors décompte des endpoints HTTP ; prise en charge du récepteur non évaluée ici.
+- [dms_file.created](https://pennylane.readme.io/reference/dms_filecreated) — événement reçu, hors décompte des endpoints HTTP ; prise en charge du récepteur non évaluée ici.
+
+### Company V2
+
+
+**Customer Invoices**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List installments for a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/installments` | [`GetCustomerInvoiceInstallmentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceInstallments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoiceinstallments) |
+| 🟡 partiel | Mark a customer invoice installment as paid | `PUT /api/external/v2/customer_invoices/{customer_invoice_id}/installments/{id}/mark_as_paid` | [`MarkAsPaidCustomerInvoiceInstallmentWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/markAsPaidCustomerInvoiceInstallment.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/markaspaidcustomerinvoiceinstallment) |
+| 🟡 partiel | List comments of a customer invoice | `GET /api/external/v2/customer_invoices/{customer_invoice_id}/comments` | [`GetCustomerInvoiceCommentsWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getCustomerInvoiceComments.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getcustomerinvoicecomments) |
+| 🟡 partiel | Add a comment to a customer invoice | `POST /api/external/v2/customer_invoices/{customer_invoice_id}/comments` | [`PostCustomerInvoiceCommentWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/postCustomerInvoiceComment.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/postcustomerinvoicecomment) |
+
+**Billing email templates**
+
+| Conformité | Nom officiel de l’endpoint | Méthode et chemin HTTP | Implémentation / preuve | Documentation officielle |
+| --- | --- | --- | --- | --- |
+| 🟡 partiel | List billing email templates | `GET /api/external/v2/billing_email_templates` | [`GetBillingEmailTemplatesWithResponse`](https://github.com/ritoon/sdk-pennylane/blob/a90a8fda3835c9b1d102f23102a29dd7cec46bc5/docs/endpoints/getBillingEmailTemplates.md) · Test OK | [Pennylane](https://pennylane.readme.io/reference/getbillingemailtemplates) |
+
+## Actualiser ce tableau
+
+1. Relire l’index officiel et conserver exactement ses intitulés, rubriques et ordre ; ajouter toute nouvelle route, même si elle est absente du SDK.
+2. Récupérer les schémas officiels détaillés et comparer méthode, chemin, paramètres, champs obligatoires, types, nullabilité, unions, formats de corps, réponses et scopes au contrat embarqué.
+3. Pour chaque écart, préciser le champ ou comportement concerné sur la ligne ; garder 🟡 tant que l’écart ou le contrôle reste ouvert. Passer à ✅ seulement après comparaison et tests concluants ; utiliser ❌ pour les opérations manquantes.
+4. Exécuter `go test ./...`, mettre à jour la date, le commit, les compteurs et les preuves. Suivre la [procédure de régénération du SDK](https://github.com/ritoon/sdk-pennylane/blob/main/docs/generation.md) si le contrat change.
+
+Ce tableau est un instantané manuel, pas une surveillance automatique du portail Pennylane.
