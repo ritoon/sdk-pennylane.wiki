@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-24",
+  "sdk_commit": "a90a8fda3835c9b1d102f23102a29dd7cec46bc5",
+  "downloaded_pages": 189,
+  "endpoints": 186,
+  "schema_differences": 17,
+  "request_union_issues": 17,
+  "overlap_schema_union": 6,
+  "documentary_differences": 31,
+  "conformity_verified": 151,
+  "conformity_differences": 35,
+  "coverage_incomplete": 25,
+  "contract_tests_passed": 186,
+  "packages_passed": 4,
+  "roundtrip_cases": 227,
+  "roundtrip_cases_with_issues": 25,
+  "normalization_conflicts": 0,
+  "sandbox_tests": 0
+}
